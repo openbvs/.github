@@ -15,4 +15,4 @@ Their source code comes here, one program at a time.
 
 **Website:** [openbvs.com](https://openbvs.com) · **X:** [@openbvs](https://x.com/openbvs)
 
-<sub>from openbvs · BVS Doctors Ltd · London</sub>
+<sub>from openbvs · BVS Doctors Ltd · London · maintained by <a href="https://github.com/bvsdoctorsuk">@bvsdoctorsuk</a></sub>
