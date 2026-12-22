@@ -12,6 +12,7 @@ Their source code comes here, one program at a time.
 | Repository | What it is |
 |---|---|
 | [openbvs.com](https://github.com/openbvs/openbvs.com) | The openbvs home page |
+| [spineyoyo-viewer](https://github.com/openbvs/spineyoyo-viewer) | Full DICOM viewer in the browser; images never leave your computer. Not for diagnosis. |
 
 **Website:** [openbvs.com](https://openbvs.com) · **X:** [@openbvs](https://x.com/openbvs)
 
